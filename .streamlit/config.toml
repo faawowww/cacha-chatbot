@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#6B2D3E"
+backgroundColor = "#fdf8f5"
+secondaryBackgroundColor = "#f5ede9"
+textColor = "#3d1a22"
+font = "sans serif"
+
+[server]
+# Izinkan embed lewat iframe (CORS)
+enableCORS = false
+enableXsrfProtection = false

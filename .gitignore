@@ -1,0 +1,18 @@
+# Dataset & model — upload manual ke Streamlit atau simpan di Git LFS
+# kalau filenya kecil (<100MB) boleh di-commit langsung
+data/dataset_fiqh_haid.csv
+models/sbert_embeddings.npy
+models/tfidf_matrix.pkl
+models/tfidf_vectorizer.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
